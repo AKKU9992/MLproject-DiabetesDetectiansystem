@@ -76,7 +76,7 @@ def generate_health_advice(prediction, prob, user_data):
     Uses LangChain and an LLM to generate an explanation and personalized health advice.
     """
     try:
-        os.environ["GOOGLE_API_KEY"] = "AIzaSyBA_1R6Nmimo-qlwL4Cm_eP_8EYMiNyI6Q"
+        os.environ["GOOGLE_API_KEY"] = ""
         
         # Initialize Google Gemini Chat Model via LangChain
         llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0.7)
